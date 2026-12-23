@@ -44,7 +44,7 @@ call "%TOOL%" reset
 set "RC=%ERRORLEVEL%"
 echo.
 if "%RC%"=="0" (
-    echo   Finished. Reopen OpenCode to continue chatting.
+    echo   Finished. If OpenCode was open, it was reopened.
 ) else (
     echo   Something went wrong. See the messages above.
 )

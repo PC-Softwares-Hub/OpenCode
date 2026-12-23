@@ -14,8 +14,8 @@ Portable Windows toolkit that resets OpenCode's free-limit lockout locally, with
 Keep `Firehawk-Fix.bat` beside the `Firehawk-OpenCode-Fix` folder.
 
 1. Download or clone this repository.
-2. Run `Firehawk-Fix.bat`.
+2. Double-click `Firehawk-Fix.bat` in File Explorer (not inside OpenCode's terminal). It closes OpenCode while resetting, repairs broken session rows, and reopens OpenCode if it was open.
 3. If it reports the same egress block, reboot your router/modem to get a new IP address, then run it again.
-4. Reopen OpenCode after it finishes.
+4. If a large chat still gets a free-limit refusal after reset, switch that chat to another model/provider or wait for the quota reset. The reset cannot create free quota.
 
 If Node.js, OpenCode, or its database is missing, the tool prints the official download link and stops without changing anything.
